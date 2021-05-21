@@ -2,7 +2,7 @@
 > I am working on adding older tutorials from my google drive to GitHub repositories    
 > So this list will be updated over time.    
 >    
-> Any white text in the list has not been made public just yet but will be soon.
+> Any white/black text in the list has not been made public just yet but will be soon.
 ***
 * Alternative Blocks
 * [Ambient Particles](https://github.com/MCreator-Examples/Ambient-Particles)
