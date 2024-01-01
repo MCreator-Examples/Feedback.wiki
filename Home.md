@@ -1,2 +1,2 @@
-# MCreator Lore Series
-You can find a full list of current plans for the lore series [here]()
+# Welcome
+MCreator Examples is the official place for [NorthWestTrees MCreator](https://www.youtube.com/@NorthWestTreesMCreator) YouTube channel to post example workspaces and assets for the MCreator community. We also have a repository for people to request tutorials that we go through when we are low on ideas for things to work on. GitHub provides us with a free way to distribute examples of workspaces to the community for the tutorials we make on our YouTube channel. It makes searching for content a lot easier for people.
