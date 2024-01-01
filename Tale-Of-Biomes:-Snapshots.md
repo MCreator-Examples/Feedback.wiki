@@ -7,7 +7,7 @@ By downloading you agree to not distribute the modification or its snapshots to 
 
 # FEEDBACK & ISSUES
 - [Report Tale of Biomes issue](https://github.com/MCreator-Examples/Feedback/issues/new?assignees=&labels=Tale+Of+Biomes&projects=&template=Tale-Of-Biomes-Issues.yml)
-- [Suggest Feature for MCreator Lore]()
+- [Suggest Feature for MCreator Lore](https://github.com/MCreator-Examples/Feedback/issues/new?assignees=&labels=MCreator+Lore&projects=&template=share-mcreator-lore-project-suggestion.yml)
 
 # RELEASE DATE
 There is no release date at this time for the mod.
