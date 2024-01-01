@@ -16,4 +16,5 @@ Snapshots will hopefully be released on the first week of each month.
 ### TALE OF BIOMES SNAPSHOTS
 | 📆 RELEASE DATE | ⚙ MOD BUILD | 🛠 API BUILD | ⭐ CLIENT DOWNLOAD | 🧪 DEVELOPMENT DOWNLOAD | 📑 MOD CHANGELOG |
 | --- | --- | --- | --- | --- | --- |
-| Jan/01/2024 | Indev 0.1.0 | Forge 1.20.1 | Download [ZIP] | Download [ZIP] | Changelog [TXT] |
+| Jan/01/2024 | Indev 0.1.0 | Forge 1.20.1 | Download [ZIP] | Download [ZIP] | [Changelog [TXT]](https://github.com/MCreator-Examples/Feedback/files/13802565/TaleOfBiomes-Indev-0.1.0.txt)
+) |
