@@ -14,3 +14,7 @@ Below are some pages where you can find more information about my plans.
 - [MCreator Lore: Entities](https://github.com/MCreator-Examples/Feedback/wiki/MCreator-Lore:-Entities)
 - [MCreator Lore: Plants](https://github.com/MCreator-Examples/Feedback/wiki/MCreator-Lore:-Plants)
 - [MCreator Lore: Structures](https://github.com/MCreator-Examples/Feedback/wiki/MCreator-Lore:-Structures)
+
+## RELEASES
+### TALE OF BIOMES
+- [SNAPSHOTS](https://github.com/MCreator-Examples/Feedback/wiki/Tale-Of-Biomes:-Snapshots)
