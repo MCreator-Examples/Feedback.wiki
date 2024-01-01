@@ -6,7 +6,7 @@ The mod I am working on in this series is called Tale Of Biomes (ToB). You can f
 By downloading you agree to not distribute the modification or its snapshots to any other sites, or use it in any way that is illegal or harmful to one's personal property or self. And fully understand that these versions are not designed for regular gameplay. You may share this page with your friends if you want to give people the modification but under no circumstances shall the modification be used or claimed as anyone's property other than the developer of this modification NorthWestTrees Gaming (Kieran G. W. Martin).
 
 # FEEDBACK & ISSUES
-- [Report Tale of Biomes issue]()
+- [Report Tale of Biomes issue](https://github.com/MCreator-Examples/Feedback/issues/new?assignees=&labels=Tale+Of+Biomes&projects=&template=Tale-Of-Biomes-Issues.yml)
 - [Suggest Feature for MCreator Lore]()
 
 # RELEASE DATE
